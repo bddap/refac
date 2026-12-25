@@ -26,13 +26,11 @@ modification.
 ## Types
 
 Prefer real types over `serde_json::Value` or stringly-typed data for anything
-refac constructs or controls. The one sanctioned `Value` is a payload echoed back
-to a provider verbatim for byte-fidelity (re-serializing would reorder fields) —
-and that exception carries a WHY comment.
+refac constructs or controls.
 
 ## Build & test
 
-The toolchain is pinned via nix, not rustup. From a clone:
+From a clone:
 
 ```bash
 cargo test
